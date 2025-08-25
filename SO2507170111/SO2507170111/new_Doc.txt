@@ -1,0 +1,5 @@
+MODEL:gerber_FM_TX_V4_Macom 
+SIZE:  T=0.12MM
+DATE:2025-07-18 22:00  
+NO:SO2507170111-1    8264769A   已加
+[无铝框钢片]
